@@ -26,7 +26,7 @@ RMSE is in units of $100,000, so the boosting model's typical error is about $45
 - **Location (latitude and longitude) also mattered in both models.** House prices vary a lot by area, for example between coastal and inland California.
 
 ## Feature Importance for XGBoost
-![XGBoost feature importance](featur_importance_xg.png)
+![XGBoost feature importance](feature_importance_xg.png)
 
 ## Feature Importance for Random Forest
 ![Random forest feature importance](feature_importance_RF.png)
