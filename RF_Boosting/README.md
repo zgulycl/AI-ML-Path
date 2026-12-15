@@ -24,3 +24,9 @@ RMSE is in units of $100,000, so the boosting model's typical error is about $45
 - **Boosting performed better on this dataset.** It reduced RMSE by about 10% and raised R² from 0.816 to 0.849.
 - **Median income was the most important feature in both models**, which makes sense because people with higher incomes can afford more expensive homes.
 - **Location (latitude and longitude) also mattered in both models.** House prices vary a lot by area, for example between coastal and inland California.
+
+## Feature Importance for XGBoost
+![Feature importance](feature_importance_xg.png)
+
+## Feature Importance for Random Forest
+![Feature importance](feature_importanceRF.png)
