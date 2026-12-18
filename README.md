@@ -14,8 +14,8 @@ A hands-on learning repository where I implement machine learning and deep learn
 | --- | --- | --- |
 | 1. ML foundations | Generalisation, bias–variance, regularisation, cross-validation, evaluation metrics | ✅ Done |
 | 2. Classical supervised learning | Linear & logistic regression, KNN, Naive Bayes, SVMs, decision trees, random forests | ✅ Done |
-| 3. Boosting | AdaBoost, gradient boosting, XGBoost, LightGBM | 🔄 In progress |
-| 4. Unsupervised learning | Clustering, dimensionality reduction, anomaly detection | ⏳ Planned |
+| 3. Boosting | AdaBoost, gradient boosting, XGBoost, LightGBM | ✅ Done | 
+| 4. Unsupervised learning | Clustering, dimensionality reduction, anomaly detection | 🔄 In progress |
 | 5. Deep learning fundamentals | MLPs, backpropagation, optimisers, regularisation techniques | ⏳ Planned |
 | 6. Computer vision | CNNs and classic architectures, data augmentation, detection and segmentation, face detection and recognition | ⏳ Planned |
 | 7. Sequence models & NLP | RNNs, LSTMs, word embeddings, sequence-to-sequence, Transformers | ⏳ Planned |
